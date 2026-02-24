@@ -1,0 +1,11 @@
+# ignore installers / git folders
+Git/
+Git-*.exe
+
+# ignore PDFs (books are large/copyrighted)
+*.pdf
+harrypotter.pdf
+goblet_of_fire.pdf
+
+# ignore temp outputs if you want (optional)
+# *.tmp

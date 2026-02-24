@@ -1,0 +1,16 @@
+"der"	1
+"dle"	2
+"dles"	1
+"dows"	1
+"erately"	1
+"hangleton"	5
+"hangletons"	1
+"istry"	1
+"mis"	1
+"muggles"	2
+"nagini"	2
+"quidditch"	3
+"tered"	1
+"ther"	1
+"vil"	1
+"wormtail"	12
